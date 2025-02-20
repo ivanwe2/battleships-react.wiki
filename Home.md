@@ -16,6 +16,7 @@ Here are some sources I used to learn React:
 - [React Course for Beginners – freeCodeCamp](https://www.youtube.com/watch?v=Tn6-PIqc4UM)  
 - [React Explained Simply](https://www.youtube.com/watch?v=s2skans2dP4)  
 - [React in 100 Seconds](https://www.youtube.com/watch?v=SqcY0GlETPk&t=785s)  
+-[TypeScript class-GeeksforGeeks](https://www.geeksforgeeks.org/typescript-class/)
 
 ---
 
